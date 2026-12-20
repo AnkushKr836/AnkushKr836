@@ -80,25 +80,25 @@ Neon arcade experiments, prototypes, and the occasional sensor that finally talk
   <img src="https://streak-stats.demolab.com?user=AnkushKr836&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
+
 ## `05 / BREAKOUT ARCADE`
 
 <p align="center">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-breek-dark.svg"
+      srcset="https://raw.githubusercontent.com/AnkushKr836/AnkushKr836/output/github-contribution-grid-breek-dark.svg"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-breek.svg"
+      srcset="https://raw.githubusercontent.com/AnkushKr836/AnkushKr836/output/github-contribution-grid-breek.svg"
     />
     <img
       alt="GitHub Contribution Breakout Game"
-      src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-breek.svg"
+      src="https://raw.githubusercontent.com/AnkushKr836/AnkushKr836/output/github-contribution-grid-breek.svg"
     />
   </picture>
 </p>
-
 <p align="center"><sub>BREAKOUT · DAILY BUILD · INSERT COFFEE. BUILD THINGS.</sub></p>
 
 ---
