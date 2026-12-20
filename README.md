@@ -84,9 +84,18 @@ Neon arcade experiments, prototypes, and the occasional sensor that finally talk
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnkushKr836/AnkushKr836/output/breakout-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnkushKr836/AnkushKr836/output/breakout-contribution-graph.svg" />
-    <img alt="Breakout game played across my GitHub contribution graph" src="https://raw.githubusercontent.com/AnkushKr836/AnkushKr836/output/breakout-contribution-graph.svg" width="100%" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-breek-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-breek.svg"
+    />
+    <img
+      alt="GitHub Contribution Breakout Game"
+      src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-breek.svg"
+    />
   </picture>
 </p>
 
